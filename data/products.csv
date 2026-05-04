@@ -1,0 +1,100 @@
+product_id,name,category,price,rating,rating_count,description,image_url
+1,Wireless Earbuds Pro,Electronics,2999,4.5,312,High-quality wireless earbuds with ANC and 24hr battery life,https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400
+2,Smartphone X12,Electronics,49999,4.3,892,Latest flagship smartphone with 5G and 108MP camera,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400
+3,Laptop UltraBook,Electronics,64999,4.6,534,Lightweight laptop with 16GB RAM and Intel i7,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400
+4,Smart Watch Series 5,Electronics,8999,4.2,421,Fitness tracking smartwatch with heart rate monitor,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+5,Bluetooth Speaker,Electronics,3499,4.4,267,Portable waterproof speaker with 360 sound,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400
+6,4K Monitor,Electronics,24999,4.7,189,27-inch 4K display 144Hz for professionals and gamers,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400
+7,Gaming Headset,Electronics,4999,4.3,345,Surround sound gaming headset with noise cancellation,https://images.unsplash.com/photo-1599669454699-248893623440?w=400
+8,Mechanical Keyboard,Electronics,6999,4.5,278,RGB mechanical keyboard with blue switches,https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400
+9,Webcam HD 1080p,Electronics,2499,4.1,156,Full HD webcam with autofocus and built-in mic,https://www.tpstech.in/cdn/shop/products/01_27070f1b-90c1-44c5-b08d-ed1fb500089a.jpg?v=1599642587
+10,USB-C Hub 7-in-1,Electronics,1999,4.4,432,Multiport hub with HDMI 4K and fast charging,https://ifyxstore.com/cdn/shop/files/61bmW-etBHL._AC_SL1500_2048x.jpg?v=1717496489
+11,Classic White Tee,Clothing,499,4.1,678,100% cotton premium T-shirt in multiple sizes,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400
+12,Slim Fit Jeans,Clothing,1499,4.0,543,Stretch denim slim-fit jeans for men,https://images.unsplash.com/photo-1542272604-787c3835535d?w=400
+13,Winter Jacket,Clothing,3999,4.5,321,Insulated waterproof jacket for extreme cold,https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400
+14,Running Shoes,Clothing,2999,4.6,876,Lightweight cushioned running shoes with air sole,https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400
+15,Formal Shirt,Clothing,1299,4.2,432,Wrinkle-free formal shirt for office wear,https://reidandtaylor.in/cdn/shop/files/RT-065-Lt-Grey_1_41c33737-31a7-4567-814a-b7206a1f22da.jpg?v=1753262203&width=1080
+16,Sports Shorts,Clothing,799,4.3,567,Quick-dry sports shorts for gym and running,https://image.hm.com/assets/hm/52/00/5200ccc262d65fd3531932b36a91bef681d4fee8.jpg?imwidth=2160
+17,Hoodie Premium,Clothing,1799,4.4,389,Soft fleece hoodie with kangaroo pocket,https://echolope.com/cdn/shop/files/premium-unisex-mens-oversized-beige-hoodie-ultra-soft-fleece-for-everyday-comfort-410053.jpg?v=1748173345
+18,Leather Belt,Clothing,699,4.0,234,Genuine leather belt with metal buckle,https://imagescdn.peterengland.com/img/app/product/3/39668617-13549345.jpg
+19,Cap Unisex,Clothing,399,4.2,456,Adjustable cotton cap for outdoor activities,https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400
+20,Sneakers Casual,Clothing,1999,4.5,678,Comfortable casual sneakers for everyday wear,https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400
+21,Python Mastery,Books,599,4.8,1234,Complete guide to Python programming from beginner to expert,https://cdn.kobo.com/book-images/07adeeb6-a2f1-4a95-a9ff-489db16ed3f2/1200/1200/False/python-mastery.jpg
+22,The Lean Startup,Books,449,4.7,987,Build a successful startup with validated learning,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbdtZ7hZhjZf4pTpj66Xj9Jx5c7E6zqNhTSw&s
+23,Atomic Habits,Books,399,4.9,2345,Tiny changes remarkable results by James Clear,https://cultivatewhatmatters.com/cdn/shop/articles/atomic-habits.jpg?v=1624827508
+24,Deep Work,Books,349,4.6,876,Rules for focused success in a distracted world,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScfW_fgFMYRBLzDs6QhIG885ddjaXGCvpTtg&s
+25,Clean Code,Books,649,4.8,765,A handbook of agile software craftsmanship,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKCdNEet8au-d-HkCBWiTZs9WLw14MTQXwsw&s
+26,The Pragmatic Programmer,Books,699,4.7,543,Your journey to mastery in software development,https://fivebooks.com/book/the-pragmatic-programmer-from-journeyman-to-master/shareimage.jpg
+27,Designing Data-Intensive Apps,Books,799,4.9,432,The big ideas behind reliable scalable systems,https://lp.scylladb.com/hubfs/Imported%20sitepage%20images/1200x628-oreilly-book.png
+28,Introduction to Algorithms,Books,1299,4.6,321,Comprehensive introduction to algorithms and data structures,https://dhjhkxawhe8q4.cloudfront.net/mit-press/wp-content/uploads/2022/06/01204329/Cormen.algorithms.teaser.post_.1050.700.jpg
+29,The Psychology of Money,Books,399,4.8,1567,Timeless lessons on wealth greed and happiness,https://www.bookishadda.com/cdn/shop/files/46_98219ca0-5109-4404-8cb2-dc97bdcd55e1.png?v=1702379744&width=1946
+30,Rich Dad Poor Dad,Books,299,4.5,2134,What the rich teach their kids about money,https://icrrd.com/public/media/01-11-2020-083226richdad-poor-dad.jpg
+31,Coffee Maker Deluxe,Home & Kitchen,4999,4.3,345,Programmable 12-cup coffee maker with thermal carafe,https://thecoffeeco.in/wp-content/uploads/2024/06/Gaggia-Espresso-Deluxe-2-Lifestyle.jpg.webp
+32,Air Purifier HEPA,Home & Kitchen,7999,4.4,234,HEPA air purifier for rooms up to 500 sq ft,https://veriluxhub.com/cdn/shop/files/61s9jMN8RiL_d799281d-7c73-4a6f-b793-560519265cd1.jpg?v=1732789004
+33,Stand Mixer Pro,Home & Kitchen,12999,4.5,178,Professional 5L kitchen stand mixer with 10 speeds,https://cdn.procook.co.uk/76e40f56-786a-4313-a74e-b0ce00e85a0c/Product-image-square/9446_LS1-9446.jpg?dpr=2&width=750&format=pjpg&auto=webp&crop=1:1
+34,Instant Pot 7-in-1,Home & Kitchen,8999,4.7,567,Multi-use pressure cooker slow cooker and steamer,https://www.thespruceeats.com/thmb/tckTkrH4Stz7oaROI0JEi6XioCE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/1SP4067671-HeroSquare-feb46737e905436c814a0c92e1eeb860.jpg
+35,Robot Vacuum,Home & Kitchen,14999,4.3,234,Smart robot vacuum with auto-mapping and WiFi,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJj-TiGvomcmiFtxu3CQM5ET2kUrPsTZsWYg&s
+36,Air Fryer XL,Home & Kitchen,5999,4.6,456,6L air fryer with 8 preset cooking programs,https://media.istockphoto.com/id/1352071921/photo/oil-free-fryer.jpg?s=2048x2048&w=is&k=20&c=xA3m8vwiDPvu7YDO-1X-4wCHxwX84-LKGouJxktjJiQ=
+37,Water Purifier RO,Home & Kitchen,9999,4.4,321,7-stage RO water purifier with UV sterilization,https://www.aquaproduct.in/cdn/shop/files/Aqua2090RO_UV_TDS_AlkalineWaterPurifier_10L_PremiumMetallicBlue_1.jpg?v=1752750539
+38,Microwave Oven,Home & Kitchen,6999,4.2,289,25L convection microwave with grill function,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400
+39,Blender Pro,Home & Kitchen,3999,4.5,378,1200W professional blender for smoothies and soups,https://nutribulletindia.com/cdn/shop/files/Main_Image_900w_Slate_2583f362-4503-4fe8-963c-43d1714510db.jpg?v=1746611392
+40,Non-Stick Cookware Set,Home & Kitchen,4499,4.4,456,5-piece non-stick cookware set with glass lids,https://images.pexels.com/photos/31110049/pexels-photo-31110049.jpeg
+41,Yoga Mat Premium,Sports,999,4.4,678,6mm thick non-slip yoga mat with alignment lines,https://images.pexels.com/photos/8437015/pexels-photo-8437015.jpeg
+42,Resistance Bands Set,Sports,699,4.3,543,Set of 5 resistance bands 10-50 lbs for full body workout,https://contents.mediadecathlon.com/p2743201/45f245b00da82af0bfedda4b6c39704c/p2743201.jpg
+43,Dumbbells Pair 10kg,Sports,5999,4.6,345,Cast iron dumbbell pair with rubber coating,https://6262fitness.com/wp-content/uploads/2024/07/38-040-10kg-Rubber-Covered-Hex.Dumbbells-Free-Weights.jpg
+44,Treadmill Foldable,Sports,24999,4.2,123,Foldable treadmill with 12 programs and LCD display,https://5.imimg.com/data5/RM/BI/SO/SELLER-75895709/folding-treadmill.jpg
+45,Cycling Helmet,Sports,1999,4.5,234,Lightweight cycling helmet with adjustable fit,https://contents.mediadecathlon.com/p2637980/9ea70896dac5a1eba74426b269311daa/p2637980.jpg
+46,Badminton Set,Sports,1299,4.3,456,Complete badminton set with rackets net and shuttles,https://tiimg.tistatic.com/fp/1/005/209/premium-quality-badminton-racket-set-945.jpg
+47,Gym Gloves,Sports,499,4.4,678,Anti-slip gym gloves with wrist support,https://contents.mediadecathlon.com/p2832343/efa3342d40b108ce1a1e898b507c5555/p2832343.jpg
+48,Jump Rope Speed,Sports,399,4.5,543,Adjustable speed jump rope with ball bearings,https://i5.walmartimages.com/seo/Athletic-Works-Speed-Jump-Rope-with-Light-Weight-Handles-9-Length-Black_64c03392-d085-4649-8a66-a1c13889cef6.c30b4a070760547b109bda47f0d41f91.jpeg
+49,Pull Up Bar,Sports,1499,4.3,345,Doorframe pull up bar no installation required,https://strausssport.com/cdn/shop/files/71IZlzrZx6L.jpg?v=1738374336
+50,Protein Shaker,Sports,599,4.6,789,BPA-free protein shaker with mixing ball 700ml,https://image-cdn.ubuy.com/xtk-shaker-bottle-16oz-protein-shaker/400_400_100/693e6eb45bb9ae3e5d0a2e6d.jpg
+52,Lipstick Matte Set,Beauty,699,4.5,789,Set of 6 long-lasting matte lipsticks,https://bellavitaorganic.com/cdn/shop/files/1_7_5a634208-c5a4-4965-aa34-858e2df1798d.jpg?v=1723024188
+53,Skincare Serum,Beauty,1499,4.7,432,Vitamin C brightening serum for glowing skin,https://www.brillare.co.in/cdn/shop/files/Brillare-Salicylic-Acid-Face-Serum-1_c00ada69-31c6-4d41-bf2e-00c736c99edd.jpg?v=1761383160
+54,Hair Dryer Pro,Beauty,2999,4.3,321,1800W ionic hair dryer with diffuser attachment,https://beardo.in/cdn/shop/files/Beardo_Style_Tornado_Hair_Dryer_05.jpg?v=1713182796
+55,Perfume Elixir,Beauty,3499,4.6,234,Long-lasting floral perfume 100ml EDP,https://perfumepalace.in/cdn/shop/files/6_2995b333-5cbe-4b91-909f-95dc8ef9604a.png?v=1721366276
+56,Face Wash Gel,Beauty,399,4.2,876,Oil control face wash for oily and combination skin,https://images-static.nykaa.com/media/catalog/product/0/a/0afdf748906037150058_1.jpg?tr=w-500
+57,Eyeshadow Palette,Beauty,1299,4.5,543,24-shade eyeshadow palette with matte and shimmer,https://www.reneecosmetics.in/cdn/shop/files/FearlessEyeshadowPalette-NUDE1.jpg?v=1742483792&width=1946
+58,Sunscreen SPF50,Beauty,599,4.6,678,Lightweight sunscreen with PA+++ protection,https://nutrinormwellness.com/cdn/shop/files/sunscreen-lotion-spf-30-6.webp?v=1718186897&width=1946
+59,Nail Polish Set,Beauty,499,4.3,432,Set of 10 chip-resistant nail polishes,https://verymiss.in/cdn/shop/files/1.png?v=1693404110&width=1445
+60,Hair Serum,Beauty,799,4.4,345,Anti-frizz hair serum for smooth shiny hair,https://www.khadinatural.com/cdn/shop/files/Artboard_1_copy_5ed2554f-6e58-4926-b9b3-3a7832d94f09.jpg?v=1720865599
+61,DSLR Camera,Photography,54999,4.7,234,24MP DSLR camera with 18-55mm kit lens,https://petapixel.com/assets/uploads/2022/09/canon-5d-mark-iv-dslr-800x420.jpg
+62,Camera Tripod,Photography,1999,4.4,456,Lightweight aluminum tripod with ball head,https://www.ugreenindia.com/cdn/shop/files/71Vk0t7JIgL._SL1500.jpg?v=1763827447&width=1214
+63,Camera Bag,Photography,2499,4.3,321,Waterproof DSLR camera bag with laptop compartment,https://smiledrive.in/cdn/shop/files/Waterproof-Mini-DSLR-Backpack-Camera-Bag-Backpack-with-Adjustable-Dividers-Smiledrive-1650440532.webp
+64,LED Ring Light,Photography,3499,4.5,567,18-inch LED ring light with phone holder and stand,https://www.digitek.net.in/cdn/shop/files/61JRB9-HGjL.jpg?v=1700294012&width=2048
+65,Memory Card 128GB,Photography,999,4.6,789,128GB UHS-I SD card with 100MB/s read speed,https://poojaelectronics.in/storage/2022/10/SanDisk-128GB-Extreme-PRO-UHS-I-SDXC-200MBs-Memory-Card-Online-Buy-Mumbai-India_03.jpg
+66,Camera Lens 50mm,Photography,14999,4.8,178,50mm f1.8 prime lens for portrait photography,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKFVDFFJrOwNtDxRXMgCucW01dlogtNtkj_Q&s
+67,Drone Mini,Photography,29999,4.4,123,Foldable mini drone with 4K camera and GPS,https://flyworldgadget.in/wp-content/uploads/2025/09/dji-mini-5-pro-4.webp
+68,Photo Printer,Photography,8999,4.2,234,Wireless photo printer for 4x6 instant prints,https://ampro.in/wp-content/uploads/2023/11/Canon-PIXMA-MegaTank-G3730-jpg.webp
+69,ND Filter Set,Photography,1499,4.5,321,Set of 4 ND filters for landscape photography,https://fotocentreindia.com/wp-content/uploads/GoPro-ND-Filter-4-Pack-Online-Buy-in-India_1.jpg
+70,Camera Cleaning Kit,Photography,599,4.3,456,Complete camera sensor and lens cleaning kit,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi335HiT9TnmWXbWwFXgddF2r6AUY8XiyPAg&s
+71,Monopoly Classic,Toys & Games,999,4.5,876,Classic Monopoly board game for family fun,https://icrafthome.com/cdn/shop/files/71xycAHJAWL._SL1200.jpg?v=1773661125
+72,LEGO City Set,Toys & Games,2499,4.7,654,500-piece LEGO city building set for kids,https://mayatoys.in/wp-content/uploads/2023/02/L60372-1.jpg
+73,Remote Control Car,Toys & Games,1799,4.4,432,1:16 scale RC car with 30km/h top speed,https://img.clevup.in/273060/download-2025-01-07T122019638-1736233020512.jpeg?width=600&format=webp
+74,Chess Set Premium,Toys & Games,1499,4.6,321,Wooden chess set with weighted pieces,https://m.media-amazon.com/images/I/91oBglarRpL.jpg
+75,Puzzle 1000 Pieces,Toys & Games,799,4.3,567,1000-piece landscape jigsaw puzzle,https://5.imimg.com/data5/ECOM/Default/2024/10/461837720/KB/PC/LQ/234139847/h9dbf7e1a81e847d99cbc54918430346fl-jpg-720x720q50-500x500.webp
+76,Drone Racing Kit,Toys & Games,4999,4.2,123,FPV drone racing kit for beginners,https://rcdrone.top/cdn/shop/products/Hc00640c8ee5f4173aa98ac63c3ca41deA.jpg?v=1718149490&width=1445
+77,Action Figure Set,Toys & Games,1299,4.4,456,Set of 6 superhero action figures,https://img.clevup.in/371084/SKU-6761_0-1747755872956.jpg?width=600&format=webp
+78,Card Game UNO,Toys & Games,399,4.7,987,Original UNO card game for 2-10 players,https://singhvarieties.in/wp-content/uploads/2024/10/uno-card-game-1.webp
+79,Telescope Starter,Toys & Games,3999,4.5,234,70mm refractor telescope for beginners,https://image-cdn.ubuy.com/telescope-for-kids-telescopes-for/400_400_100/64da9ef1333a2f78767dbb0b.jpg
+80,Scrabble Deluxe,Toys & Games,1199,4.6,345,Deluxe Scrabble board game with rotating board,https://www.wsgamecompany.com/cdn/shop/files/9b7a2a1a53a767343ffbcad389516759_afd67289-bb16-4900-9bf1-8e628c9e5448.jpg?v=1729712480&width=400
+81,Whey Protein 2kg,Health,2499,4.6,876,Chocolate whey protein isolate 25g protein per serving,https://www.optimumnutrition.co.in/cdn/shop/files/748927065732_7_59f250c7-f53f-4914-867b-ca55b2ec3a8b.jpg?v=1773298005&width=1946
+82,Multivitamin Pack,Health,899,4.4,654,Complete daily multivitamin with minerals,https://shop.virgouap.com/cdn/shop/files/VirgoMultivitamin-1.jpg?v=1725620747
+83,Fish Oil Capsules,Health,699,4.5,543,Omega-3 fish oil 1000mg for heart health,https://www.nutrabliss.in/cdn/shop/files/WhatsApp_Image_2024-08-21_at_3.06.14_PM.jpg?v=1724235401
+84,Blood Pressure Monitor,Health,2999,4.3,321,Automatic digital blood pressure monitor,https://shop.beatoapp.com/cdn/shop/files/Omron_x_BeatO1.webp?v=1772458303&width=2160
+85,Glucometer Kit,Health,1499,4.4,234,Blood glucose monitoring kit with 50 test strips,https://cdn01.pharmeasy.in/dam/products_otc/000660/accu-chek-active-glucometer-kit-with-free-10-strips-6.1-1726639776.jpg
+86,Massage Gun,Health,4999,4.7,432,Deep tissue massage gun with 6 attachments,https://diamu.com.bd/wp-content/uploads/2023/08/MERACH-9D-Mini-Massage-Gun.png
+87,Vitamin D3,Health,499,4.5,678,Vitamin D3 2000IU for bone and immune health,https://m.media-amazon.com/images/I/61eHoCQpEEL.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg
+88,First Aid Kit,Health,999,4.6,543,Complete 100-piece first aid kit for home,https://milansafety.com/cdn/shop/files/First-Aid-Kit-AK-I-Red-3.jpg?v=1730034905&width=1445
+89,Thermometer Digital,Health,799,4.3,432,Non-contact infrared digital thermometer,https://trigofit.in/wp-content/uploads/2025/07/Digital-ai.jpg
+90,Collagen Powder,Health,1799,4.4,321,Marine collagen powder for skin and joints,https://maltaelitesupps.com/wp-content/uploads/2023/02/Flavoured-Collagen-Powder-165g-Strawberry-_-Raspberry_1000x1000.png
+91,Office Chair Ergonomic,Furniture,12999,4.5,432,Ergonomic mesh office chair with lumbar support,https://www.nilkamalfurniture.com/cdn/shop/files/LMEGAHIBOFFCHRBRN.webp?v=1753262428
+92,Bookshelf Wooden,Furniture,8999,4.4,321,5-tier solid wood bookshelf in walnut finish,https://woodmount.in/wp-content/uploads/2025/01/Bookshelf-Danzing-scaled-1.jpg
+93,Study Table,Furniture,11999,4.3,234,L-shaped study table with storage drawers,https://ganpatiarts.com/cdn/shop/products/rosewood-sheesham-kl-141-the-attic-walnut-original-imafbqp6b8phankc.jpg?v=1756641618&width=1214
+94,Bed Side Table,Furniture,4999,4.2,345,2-drawer bedside table in oak finish,https://www.zorin.co.in/cdn/shop/files/BT-2_Liftstyle.jpg
+95,Shoe Rack,Furniture,2999,4.5,567,6-tier metal shoe rack for 24 pairs,https://furnishiaa.com/cdn/shop/files/FURNISHIAA_Sheesham_Wood_Shoe_Rack-Organizer_3_Colour_Available_-_Furnishiaa_-_-_-5984321.jpg?v=1732708316&width=1200
+96,Wardrobe 3 Door,Furniture,24999,4.3,123,3-door sliding wardrobe with mirror,https://www.nilkamalfurniture.com/cdn/shop/files/MWILLY3DWBWOMNWG_06.webp?v=1753176572
+97,Wall Clock Wooden,Furniture,1499,4.6,678,12-inch silent sweep wooden wall clock,https://www.squaro.in/cdn/shop/files/F5FD8A4A-BD56-4008-A2F2-2B6289D67E81.jpg?v=1728922481&width=1445
+98,Bean Bag XL,Furniture,3999,4.4,432,XXL bean bag with washable cover,https://rukminim2.flixcart.com/image/480/640/xif0q/bean-bag/h/y/t/xxxl-beanbag-beige-3xl-swiner-original-imagngtndfgjyfzp.jpeg?q=90
+99,TV Stand,Furniture,6999,4.3,321,55-inch TV stand with cable management,https://images.woodenstreet.de/image/data/tv-units-mdf/hailey-wall-mounted-tv-unit/exotic/updated+new/updated/upda/new-logo/9.jpg
+100,Laptop Stand,Furniture,1999,4.7,876,Adjustable aluminum laptop stand for desk,https://www.portronics.com/cdn/shop/files/1_7aa58f65-2156-4eba-bb9d-4cb6b2ba5961.jpg?v=1711450802
